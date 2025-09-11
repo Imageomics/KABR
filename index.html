@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>KABR: In-Situ Kenyan Animal Behavior Recognition from Drone Videos</title>
+
+  <!-- https://ogimage.click/ -->
+  <meta name="og:title" content="KABR" />
+  <meta name="og:description" content="In-Situ Kenyan Animal Behavior Recognition from Drone Videos" />
+  <meta name="og:url" content="https://imageomics.github.io/KABR/" />
+  <meta name="og:image" content="https://imageomics.github.io/KABR/images/KABR-header.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://imageomics.github.io/KABR/images/KABR-header.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="KABR" />
+
+  <meta name="theme-color" content="#939936">
+
+  <link href="./css/mobile.css" rel="stylesheet" type="text/css" media="screen and (max-width: 800px)">
+  <link href="./css/main.css" rel="stylesheet" type="text/css" media="screen and (min-width: 800px)">
+  <link rel="icon" href="images/icons/logo_128.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <main>
+    <div style="text-align: center">
+      <a href="kabrdata.xyz">KABR Mini-Scenes</a>
+      <details>
+        <summary>More KABR Components</summary>
+        <div class="options">
+          <p><a href="https://github.com/Imageomics/kabr-tools">KABR tools package</a></p>
+          <p><a href="https://mmmu-benchmark.github.io">KABR tools docs</a></p>
+          <p><a href="https://huggingface.co/collections/imageomics/kabr-664dff304d29e6cd7b8e1a00">KABR collection (data and models)</a></p>
+        </div>
+      </details>
+    </div>
+    <h1>KABR: In-Situ Kenyan Animal Behavior Recognition</h1>
+    <p class="centered">
+      <a class="pill-button" href="https://huggingface.co/collections/imageomics/kabr-664dff304d29e6cd7b8e1a00">
+        <img src="images/icons/huggingface.svg" /> Data and Models
+      </a>
+      <a class="pill-button wide" href="https://github.com/Imageomics/kabr-tools">
+        <img src="images/icons/github.svg" /> KABR Tools Package
+      </a>
+      <a class="pill-button wide" href="https://imageomics.github.io/kabr-tools/">
+        <!--<img src="images/icons/github.svg" /> --> KABR Tools Docs
+      </a>
+      <!--
+      <a class="pill-button" href="https://arxiv.org/abs/">
+        <img src="images/icons/arxiv.svg" /> Paper
+      </a>-->
+    </p>
+    <figure>
+      <a href="images/KABR-header.jpg">
+        <img srcset="" src="images/KABR-header.jpg" alt="KABR lightly overlayed on an image of zebras in a field" loading="lazy">
+      </a>
+    </figure>
+<!--- Provide basic overview of the KABR Collection -->
+    <h2 class="banded">KABR: Kenyan Animal Behavior Recognition from Drone Videos</h2>
+
+    <p>
+      We present a collection of novel in-situ datasets, methods, and models for animal behavior recognition from drone videos. 
+      These video and mini-scene datasets were curated from drone videos of wildlife taken at the <a href="https://mpala.org/" target="_blank"><u>Mpala Research Centre</u></a> in Kenya in January 2023. 
+      The datasets contain giraffe, plains zebra, and Grevy’s zebra behaviors. We focus on seven types of behaviors along with an additional category for occluded views. 
+      
+      Altogether, this collection is a valuable resource for experts in both machine learning and animal behavior:
+      <ul>
+        <li>
+          It provides challenging data for the development of new machine-learning algorithms for animal behavior recognition. It complements recently released, larger datasets that used videos scraped from online sources because it was gathered in-situ and therefore is more representative of how behavior recognition algorithms may be used in practice.
+        </li>
+        <li>
+          It demonstrates the effectiveness of a new animal behavior curation pipeline for videos collected in-situ using drones.
+        </li>
+        <li>
+          It provides a test set for evaluating the impact of a change in fieldwork protocols by research scientists studying animal behavior to the use of drones and recorded videos.
+        </li>
+      </ul>
+    </p>
+    <p>
+      Furthermore, the raw video datasets support various computer vision tasks including:
+      <ul>
+        <li>
+          Animal Detection: Detecting giraffes, plains zebras, and Grevy's zebras in natural settings.
+        </li>
+        <li>
+          Animal Tracking: Following individual animals across video sequences.
+        </li>
+        <li>
+          Behavior Analysis: Developing methods for temporal behavior recognition.
+        </li>
+        <li>
+          Environmental Context Analysis: Studying animal behavior in relation to environmental factors.
+        </li>
+        <li>
+          Video Preprocessing: Developing pipelines for extracting regions of interest from drone footage.
+        </li>
+        <li>
+          Multi-object Tracking: Tracking multiple animals simultaneously in wide-field drone videos.
+        </li>
+      </ul>
+    </p>
+  <!--- Provide basic descriptions of the various types of datasets that make up the KABR Collection -->
+    <h2 class="banded" id="dataset">Datasets</h2>
+    <p>
+     The overall KABR project contains multiple datasets, whose <i>raw</i> data was collected at the Mpala Research Centre in Laikipia, Kenya.
+     Specifically, these datasets are comprised of a combination of scan and focal obersvations, drone videos, telemetry data for the drone flights, and mini-scenes derived from the drone videos.
+    </p>
+    <h3>KABR Mini-Scenes</h3>
+    <p>
+      The <a href="https://huggingface.co/datasets/imageomics/KABR">KABR mini-scene dataset</a> was the first published, and is described in greater detail on the <a href="kaberdata.xyz" target="_blank">KABR Mini-Scene Website</a>.
+      This dataset is comprised of cropped drone videos of giraffes, plains zebras, and Grevy's zebras at the Mpala Research Centre with behavior labels. 
+      Raw drone videos for the KABR mini-scene dataset are coming soon to the <a href="https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos" target="_blank">KABR Mini-Scene Raw Video Dataset</a>.
+    </p>
+    <h3>KABR Methodology</h3>
+    <p>
+      The <a href="https://huggingface.co/datasets/imageomics/kabr-methodology" target="_blank">KABR Methodology Dataset</a> contains time-budget data, focal observations, scan samples, and object-detection annotations for African ungulates, recorded both from the ground and from drones. 
+      This dataset complements the original KABR Mini-Scene Dataset, providing ground-based sampling to correspond with a subset of the published mini-scenes. 
+      Specifically designed to compare Kenyan animal behavior observation methods, this dataset supports <b>object detection</b>, <b>behavior classification</b> and <b>time-budget analyses</b> from per-individual CSV logs, and <b>methodological comparisons</b> between focal, scan, and drone-based sampling.
+    </p>
+    <p>
+      The <a href="https://huggingface.co/datasets/imageomics/kabr-worked-examples" target="_blank">KABR Worked Examples Dataset</a> is comprised of manually annotated bounding box detections, mini-scenes, behavior annotations, and associated telemetry for three drone video sessions that were used for <a href="https://github.com/Imageomics/kabr-tools" target="_blank">kaber-tools</a> case studies.
+      These examples were derived from the <a href="https://huggingface.co/datasets/imageomics/KABR-raw-videos" target="_blank">KABR Raw Videos</a>, described below.
+    </p>
+    <h3>KABR Raw Videos</h3>
+    <p>
+      There are two raw video datasets:
+      <ol>
+        <li>
+          The <a href="https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos" target="_blank">KABR Mini-Scene Raw Videos</a> dataset contains the raw drone videos from which the KABR mini-scenes were derived.
+        </li>
+        <li>
+          The <a href="https://huggingface.co/datasets/imageomics/KABR-raw-videos" target="_blank">KABR Raw Videos</a> dataset contains the raw drone videos that were <b><i>not</i></b> used for the original KABR mini-scene dataset.
+        </li>
+      </ol>
+      Both raw video datasets contain original drone footage from the Mpala Research Centre in Kenya, taken during the same three-week period in January 2023; they were just processed for different tasks.
+    </p>
+    <h3>KABR Telemetry</h3>
+    <p>
+      The <a href="https://huggingface.co/datasets/imageomics/KABR-telemetry" target="_blank">KABR Telemetry Dataset</a> contains the flight telemetry data associated with the KABR mini-scene dataset. 
+      This telemetry dataset contains information about the status drone during the missions, including location and altitude, along with the bounding box dimensions of the wildlife in the frame and behavior annotation information.
+      It is intended to be used to provide guidance on executing wildlife behavior collection missions with drones, which can be conducted by drone pilots manually, or integrated into an autonomous navigation framework.
+    </p>
+    <p>
+      The <a href="https://huggingface.co/datasets/imageomics/kabr-datapalooza-2023-subset" target="_blank">KABR Datapalooza 2023 Subset</a> consists of synchronized drone telemetry, camera metadata, behavior annotations, and drone status data collected during wildlife monitoring operation for initial mini-scene release. 
+      The data was captured using drones equipped with cameras to observe animal behavior in natural habitats.
+    </p>
+
+<!--- Provide basic descriptions of the methods used for the KABR Collection -->
+    <h2 class="banded" id="methods">KABR Methods</h2>
+    <p>
+      Our approach to curating animal behaviors from drone videos is a method that we refer to as <b><i>mini-scenes extraction</i></b>. We use object detection and tracking methods to simulate centering the camera’s field of view on each individual animal and zooming in on the animal and its immediate surroundings. 
+      This compensates for drone and animal movements and provides a focused context for categorizing individual animal behavior.
+      To learn more about the mini-scenes extraction process, please see the <a href="https://kabrdata.xyz/" target="_blank">KABR Mini-Scene Website</a> and the KABR methods paper (coming soon!).
+    </p>
+    <p>
+      Since the initial KABR mini-scene publication, we have developed the <a href="https://www.github.com/Imageomics/kabr-tools" target="_blank">kabr-tools</a> package, which can be used to implement the full mini-scenes extraction pipeline, and used to create similar datasets with other animal videos.
+      It is not exclusively for generating mini-scenes, as the intermediate stages of the pipeline can be used for other tasks, such as object detection and tracking.
+      Please see the <a href="https://imageomics.github.io/kabr-tools/" target="_blank">kabr-tools documentation</a> for more information about the package and how to use it.      
+    </p>
+    <p>
+      The pipeline, as used for the KABR mini-scene dataset and <a href="https://huggingface.co/imageomics/kabr-worked-examples" target="_blank">KABR Worked Examples dataset</a>, is visually represented below; and a step-by-step description of the process is provide in the <a href="https://github.com/Imageomics/kabr-tools?tab=readme-ov-file#step-1-video-data-collection-with-drones" target="_blank">kabr-tools GitHub repository</a>.
+    </p>
+<!-- KABR tools pipeline visualization -->
+ <figure>
+      <a href="images/kabr-tools-pipeline.jpg">
+        <img srcset="" src="images/kabr-tools-pipeline.jpg" alt="A visual representation of the pipeline used to create the mini-scenes for the original KABR dataset" loading="lazy">
+      </a>
+    </figure>
+<!--- Provide basic descriptions of the various papers about the KABR Collection -->
+    <h2 class="banded" id="papers">KABR Collection Papers</h2>
+    <ul>
+      <li> 
+        <a href="https://openaccess.thecvf.com/content/WACV2024W/CV4Smalls/papers/Kholiavchenko_KABR_In-Situ_Dataset_for_Kenyan_Animal_Behavior_Recognition_From_Drone_WACVW_2024_paper.pdf" target="_blank">KABR: In-Situ Dataset for Kenyan Animal Behavior Recognition from Drone Videos</a>
+        <p>
+          This is the original KABR paper, describing the mini-scene dataset, process, and benchmarking behavior recognition models.
+        </p>
+      </li>
+      <li>
+        <a href="https://ieeexplore.ieee.org/abstract/document/10336017" target="_blank">A Framework for Autonomic Computing for In Situ Imageomics</a>
+        <p>
+        In this vision paper, we make the case for a research agenda for in situ imageomics that depends on significant advances in autonomic and self-aware computing. Precisely, we seek autonomous data collection that manages camera angles, aircraft positioning, conflicting actions for multiple traits of interest, energy availability, and cost factors.
+        </p>
+      </li>
+      <li>
+        <a href="https://arxiv.org/abs/2407.16864" target="_blank">Integrating Biological Data into Autonomous Remote Sensing Systems for In Situ Imageomics</a>
+        <p>
+        We analyzed the flight telemetry data from portions of UAV videos (from the KABR Mini-Scene Raw Videos dataset) that were usable for inferring wildlife behavior, and demonstrate how these insights can be integrated into an autonomous remote sensing system to track wildlife in real time.
+        </p>
+      </li>
+    </ul>
+
+    <p>Please cite the appropriate paper(s) and associated artifact(s) if you use them in your research.</p>
+   
+    <h2 class="banded">Acknowledgements</h2>
+    <p>
+      This work was supported by the <a href="https://imageomics.org" target="_blank"><u>Imageomics Institute</u></a>, which is funded by the US National Science Foundation's Harnessing the Data Revolution (HDR) program under <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2118240" target="_blank"><u>Award #2118240</u></a> (Imageomics: A New Frontier of Biological Information Powered by Knowledge-Guided Machine Learning).
+      Additional support was also provided by the <a href="https://icicle.osu.edu/" target="_blank"><u>AI Institute for Intelligent Cyberinfrastructure with Computational Learning in the Environment (ICICLE)</u></a>, which is funded by the US National Science Foundation under <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2112606" target="_blank"><u>Award #2112606</u></a>.
+      Any opinions, findings, conclusions, or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation.
+    </p>
+    <p>
+      We thank the field experts at <a href="https://mpala.org/" target="_blank"><u>Mpala Research Centre</u></a> for their support with data collection and logistics.
+    </p>
+
+  </main>
+  <script>
+    const details = document.querySelector("details");
+    document.addEventListener("click", function (e) {
+      if (!details.contains(e.target)) {
+        details.removeAttribute("open");
+      }
+    });
+  </script>
+</body>
+
+</html>
