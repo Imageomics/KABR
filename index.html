@@ -32,12 +32,12 @@
 <body>
   <main>
     <div style="text-align: center">
-      <a href="kabrdata.xyz">KABR Mini-Scenes</a>
+      <a href="https://kabrdata.xyz/">KABR Mini-Scenes</a>
       <details>
         <summary>More KABR Components</summary>
         <div class="options">
           <p><a href="https://github.com/Imageomics/kabr-tools">KABR tools package</a></p>
-          <p><a href="https://mmmu-benchmark.github.io">KABR tools docs</a></p>
+          <p><a href="https://imageomics.github.io/kabr-tools/">KABR tools docs</a></p>
           <p><a href="https://huggingface.co/collections/imageomics/kabr-664dff304d29e6cd7b8e1a00">KABR collection (data and models)</a></p>
         </div>
       </details>
@@ -108,14 +108,14 @@
       </ul>
     </p>
   <!--- Provide basic descriptions of the various types of datasets that make up the KABR Collection -->
-    <h2 class="banded" id="dataset">Datasets</h2>
+    <h2 class="banded" id="dataset">KABR Datasets</h2>
     <p>
      The overall KABR project contains multiple datasets, whose <i>raw</i> data was collected at the Mpala Research Centre in Laikipia, Kenya.
      Specifically, these datasets are comprised of a combination of scan and focal obersvations, drone videos, telemetry data for the drone flights, and mini-scenes derived from the drone videos.
     </p>
     <h3>KABR Mini-Scenes</h3>
     <p>
-      The <a href="https://huggingface.co/datasets/imageomics/KABR">KABR mini-scene dataset</a> was the first published, and is described in greater detail on the <a href="kaberdata.xyz" target="_blank">KABR Mini-Scene Website</a>.
+      The <a href="https://huggingface.co/datasets/imageomics/KABR">KABR mini-scene dataset</a> was the first published, and is described in greater detail on the <a href="https://kabrdata.xyz/" target="_blank">KABR Mini-Scene Website</a>.
       This dataset is comprised of cropped drone videos of giraffes, plains zebras, and Grevy's zebras at the Mpala Research Centre with behavior labels. 
       Raw drone videos for the KABR mini-scene dataset are coming soon to the <a href="https://huggingface.co/datasets/imageomics/KABR-mini-scene-raw-videos" target="_blank">KABR Mini-Scene Raw Video Dataset</a>.
     </p>
@@ -166,7 +166,7 @@
       Please see the <a href="https://imageomics.github.io/kabr-tools/" target="_blank">kabr-tools documentation</a> for more information about the package and how to use it.      
     </p>
     <p>
-      The pipeline, as used for the KABR mini-scene dataset and <a href="https://huggingface.co/imageomics/kabr-worked-examples" target="_blank">KABR Worked Examples dataset</a>, is visually represented below; and a step-by-step description of the process is provide in the <a href="https://github.com/Imageomics/kabr-tools?tab=readme-ov-file#step-1-video-data-collection-with-drones" target="_blank">kabr-tools GitHub repository</a>.
+      The pipeline, as used for the KABR mini-scene dataset and <a href="https://huggingface.co/datasets/imageomics/kabr-worked-examples" target="_blank">KABR Worked Examples dataset</a>, is visually represented below; and a step-by-step description of the process is provide in the <a href="https://github.com/Imageomics/kabr-tools?tab=readme-ov-file#step-1-video-data-collection-with-drones" target="_blank">kabr-tools GitHub repository</a>.
     </p>
 <!-- KABR tools pipeline visualization -->
  <figure>
@@ -174,6 +174,18 @@
         <img srcset="" src="images/kabr-tools-pipeline.jpg" alt="A visual representation of the pipeline used to create the mini-scenes for the original KABR dataset" loading="lazy">
       </a>
     </figure>
+
+<!--- Provide basic description of KABR collection model -->
+    <h2 class="banded" id="model">KABR Model</h2>
+    <p>
+      The <a href="https://huggingface.co/imageomics/x3d-kabr-kinetics" target="_blank">X3D KABR Kinetics Model</a> is a behavior recognition model for in situ drone videos of zebras and giraffes, built using X3D model initialized on Kinetics weights. 
+      It was trained on the <a href="https://huggingface.co/datasets/imageomics/KABR" target="_blank">KABR mini-scene dataset</a>, which is comprised of 10 hours of aerial video footage of reticulated giraffes (<i>Giraffa reticulata</i>), Plains zebras (<i>Equus quagga</i>), and Grevy’s zebras (<i>Equus grevyi</i>) captured using a DJI Mavic 2S drone. 
+      It includes both spatiotemporal (i.e., mini-scenes) and behavior annotations provided by an expert behavioral ecologist.
+    </p>
+    <p>
+      This model is available for use with the <a href="https://www.github.com/Imageomics/kabr-tools" target="_blank">kabr-tools package</a>, though custom models are easily inserted into this pipeline as well.
+    </p>
+
 <!--- Provide basic descriptions of the various papers about the KABR Collection -->
     <h2 class="banded" id="papers">KABR Collection Papers</h2>
     <ul>
